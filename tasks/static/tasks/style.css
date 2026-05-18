@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+}
+
+a.button {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #4a7afe;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+a.button:hover {
+    background: #2f5dff;
+}
+
+.task {
+    padding: 15px 20px;
+    background: #f9fafc;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #e3e6eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.task-desc {
+    font-size: 14px;
+    color: #666;
+}
+
+.delete-btn {
+    color: #ff4d4d;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    color: #d90000;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px;
+    background: #4a7afe;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2f5dff;
+}
+
+.task-actions a {
+    margin-left: 12px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.done-btn {
+    color: #4caf50;
+}
+
+.done-btn:hover {
+    color: #2e7d32;
+}
+
+.undo-btn {
+    color: #ff9800;
+}
+
+.undo-btn:hover {
+    color: #e65100;
+}
+
+.edit-btn {
+    color: #4a7afe;
+}
+
+.edit-btn:hover {
+    color: #2f5dff;
+}

@@ -1,0 +1,15 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'tasks/style.css' %}">
+
+<div class="container">
+    <h1>Редактировать задачу</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Сохранить</button>
+    </form>
+
+    <br>
+    <a class="button" href="/">Назад</a>
+</div>
